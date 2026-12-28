@@ -66,9 +66,9 @@ npm run open-in-browser
 # Package for distribution
 npm run package
 
-# Publish to Marketplace
-npm run publish
 ```
+
+**To publish:** Only John publishes: run the [Publish workflow](https://github.com/johnpapa/vscode-angular-snippets/actions/workflows/publish.yml) on `main`, then approve it. It uses Marketplace trusted publishing, so there is no token.
 
 ## Testing
 
