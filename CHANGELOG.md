@@ -1,5 +1,9 @@
 ## Angular Snippets Changelog
 
+## Unreleased
+
+- made the download much smaller, from 2.33 MB to 23 KB, by leaving out the README's animated picture and repository files. The README still shows the picture ([#230](https://github.com/johnpapa/vscode-angular-snippets/issues/230))
+
 <a name="22.0.0"></a>
 
 # 22.0.0 (2026-07-19)
