@@ -1,9 +1,22 @@
 .vscode/**
 .vscode-test/**
+.devcontainer/**
+.github/**
+.gitignore
+.DS_Store
+AGENTS.md
+CONTRIBUTING.md
+ISSUE_TEMPLATE.md
+PULL_REQUEST_TEMPLATE.md
+package-lock.json
+code_of_conduct/**
 out/test/**
 test/**
 src/**
 **/*.map
-.gitignore
 tsconfig.json
 vsc-extension-quickstart.md
+
+# The packaged README loads its picture from GitHub, so only the icon needs to ship.
+images/**
+!images/angular-shield.png
